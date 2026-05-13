@@ -97,7 +97,7 @@ This project is built using the [Foundry](https://github.com/foundry-rs/foundry)
 ### Installation
 ```bash
 # Clone the repository and install dependencies
-git clone <repo-url>
+git clone https://github.com/chucksentertainment-hash/SentryGuard.git
 cd SentryGuard
 forge install
 ```
