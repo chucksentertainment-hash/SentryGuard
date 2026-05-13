@@ -1,0 +1,7 @@
+# Foundry
+out/
+cache/
+lib/
+broadcast/
+*.gas-snapshot
+.env
